@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="Persec_Assignment_Test.Tests.csproj" />
+    <None Include="Test\Persec_Assignment_Test.Tests.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Test\**\*.cs" />
+    <None Include="Test\**\*.cs" />
+  </ItemGroup>
+
+</Project>
