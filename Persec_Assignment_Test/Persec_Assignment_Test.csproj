@@ -8,7 +8,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <None Include="Persec_Assignment_Test.Tests.csproj" />
     <None Include="Test\Persec_Assignment_Test.Tests.csproj" />
   </ItemGroup>
 

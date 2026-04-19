@@ -16,22 +16,14 @@ public static class Program
                     Bracket.Run();
                     break;
                 case "2":
-                case "sorting":
-                    Sorting.Run();
-                    break;
-                case "3":
-                case "autocomplete":
-                    Autocomplete.Run();
-                    break;
-                case "4":
                 case "romannumeral":
                     RomanNumeral.Run();
                     break;
-                case "5":
+                case "3":
                 case "positiveintsort":
                     PositiveIntSort.Run();
                     break;
-                case "6":
+                case "4":
                 case "tribonacci":
                     Tribonacci.Run();
                     break;
@@ -50,12 +42,9 @@ public static class Program
     {
         Console.WriteLine("Choose a service :");
         Console.WriteLine("1. Bracket");
-        Console.WriteLine("2. Sorting");
-        Console.WriteLine("3. Autocomplete");
-        Console.WriteLine("4. RomanNumeral");
-        Console.WriteLine("5. PositiveIntSort");
-        Console.WriteLine("6. Tribonacci");
-        Console.WriteLine("Type Exit to close program");
+        Console.WriteLine("2. RomanNumeral");
+        Console.WriteLine("3. PositiveIntSort");
+        Console.WriteLine("4. Tribonacci");
         Console.Write("\nEnter service name or number: ");
 
         return Console.ReadLine();

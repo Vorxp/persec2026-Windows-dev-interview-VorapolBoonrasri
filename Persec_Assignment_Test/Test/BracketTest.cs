@@ -18,12 +18,12 @@ public class BracketValidatorTests
     [TestMethod]
     public void IsFail()
     {
-        Assert.IsFalse(BracketValidator.IsValid("()"));
-        Assert.IsFalse(BracketValidator.IsValid("({})"));
-        Assert.IsFalse(BracketValidator.IsValid("({[]})"));
-        Assert.IsFalse(BracketValidator.IsValid("({{()}})"));
-        Assert.IsFalse(BracketValidator.IsValid("[]"));
-        Assert.IsFalse(BracketValidator.IsValid("{[]}"));
-        Assert.IsFalse(BracketValidator.IsValid("{({})}"));
+        Assert.IsFalse(BracketValidator.IsValid("("));
+        Assert.IsFalse(BracketValidator.IsValid("({)"));
+        Assert.IsFalse(BracketValidator.IsValid("(]})"));
+        Assert.IsFalse(BracketValidator.IsValid("({{)"));
+        Assert.IsFalse(BracketValidator.IsValid("]"));
+        Assert.IsFalse(BracketValidator.IsValid("]}"));
+        Assert.IsFalse(BracketValidator.IsValid("{{{[[]]}"));
     }
 }
